@@ -1,0 +1,7 @@
+.DS_Store
+.ipynb_checkpoints/
+archive.zip
+COVID-19_Radiography_Dataset/
+__MACOSX/
+*.zip
+*.tar.gz
