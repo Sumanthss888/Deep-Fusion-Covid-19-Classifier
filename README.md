@@ -79,7 +79,7 @@ The chest X-ray images are sourced from the highly regarded **[COVID-19 Radiogra
 
 ## 📊 Exploratory Data Analysis (EDA)
 
-Before training, the dataset was analyzed to confirm distribution balances, metadata correlations, and image quality. Below is the consolidated EDA dashboard showing class distributions, demographic distributions, a correlation matrix, and sample X-ray slices:
+Before training, the dataset was analyzed to confirm distribution balances, metadata correlations and image quality. Below is the consolidated EDA dashboard showing class distributions, demographic distributions, a correlation matrix, and sample X-ray slices:
 
 ![Exploratory Data Analysis](plots/eda_plots.png)
 
